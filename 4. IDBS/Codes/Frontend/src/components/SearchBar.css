@@ -1,0 +1,26 @@
+/* SearchBar.css */
+.search-bar {
+    position: relative;
+    width: 600px;
+    margin: 20px auto 0;
+}
+
+.search-bar input {
+    width: 100%;
+    /* 50px left padding ensures text doesn't overlap the icon */
+    padding: 16px 20px 16px 50px;
+    border-radius: 999px;        /* Perfect pill shape */
+    border: none;
+    background: white;           /* This is the only white part now */
+    font-size: 1rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    outline: none;
+}
+
+.search-icon {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}

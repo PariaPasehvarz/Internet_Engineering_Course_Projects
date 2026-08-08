@@ -1,0 +1,119 @@
+.profile-page {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #f9fafb;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.page-header {
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: 2rem;
+    color: #1a1a1a;
+    margin-bottom: 8px;
+}
+
+.page-header p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+.profile-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.user-info p {
+    margin: 10px 0;
+    font-size: 1rem;
+    color: #333;
+}
+
+.profile-actions-top {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.published-section h3 {
+    font-size: 1.25rem;
+    color: #111;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #f3f4f6;
+    padding-bottom: 8px;
+}
+
+.article-list-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.profile-article-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 15px 20px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+
+.profile-article-card:hover {
+    background: #f3e8ff;
+    border-color: #7e22ce;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.08);
+}
+
+.profile-article-card h4 {
+    margin: 0 0 6px 0;
+    color: black !important;
+    font-size: 1.1rem;
+}
+
+.profile-article-card p {
+    margin: 0;
+    color: #4b5563 !important;
+    font-size: 0.9rem;
+}
+
+.no-articles {
+    color: #6b7280;
+    font-style: italic;
+}
+
+.secondary-btn, .danger-btn {
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    border: none;
+    transition: background 0.2s;
+}
+
+.secondary-btn {
+    background-color: #e5e7eb;
+    color: #374151;
+}
+
+.secondary-btn:hover {
+    background-color: #d1d5db;
+}
+
+.danger-btn {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+.danger-btn:hover {
+    background-color: #fecaca;
+}

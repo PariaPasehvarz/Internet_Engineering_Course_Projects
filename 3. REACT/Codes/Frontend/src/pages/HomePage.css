@@ -1,0 +1,98 @@
+.hero-banner {
+  background:
+    linear-gradient(
+      135deg,
+      #6366f1,
+      #8b5cf6
+    );
+
+  padding: 100px 30px;
+  text-align: center;
+  color: white;
+}
+
+.hero-banner h1 {
+  font-size: 4rem;
+  margin-bottom: 15px;
+}
+
+.hero-banner p {
+  font-size: 1.25rem;
+  opacity: 0.9;
+  margin-bottom: 35px;
+}
+
+.article-grid {
+    display: grid;
+
+    grid-template-columns:
+      repeat(auto-fit, minmax(320px, 1fr));
+
+    gap: 30px;
+    max-width: 1400px;
+    margin: auto;
+    padding: 50px;
+}
+
+.empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 80px 20px;
+    background: white;
+    border-radius: 24px;
+    border: 2px dashed #e2e8f0;
+    margin-top: 20px;
+}
+
+.empty-state h3 {
+    font-size: 1.5rem;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.btn-reset {
+    background: #6366f1;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.btn-clear {
+    margin-top: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    padding: 5px 15px;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+}
+
+.banner-actions {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.btn-add {
+  background: #f59e0b;
+
+  color: white;
+
+  font-weight: 700;
+
+  padding: 14px 28px;
+
+  border-radius: 999px;
+
+  box-shadow:
+      0 10px 25px rgba(245,158,11,.35);
+
+  transition: .25s;
+}
+
+.btn-add:hover {
+  transform: translateY(-3px);
+}
